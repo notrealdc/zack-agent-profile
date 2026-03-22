@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zack — CEO & Sales Agent, NeedQuotes</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', -apple-system, sans-serif; background: #fff; color: #1a1a2e; font-size: 14px; line-height: 1.6; max-width: 850px; margin: 0 auto; padding: 60px 40px; }
+  .header { background: linear-gradient(135deg, #1a1a2e 0%, #3B82F6 100%); color: white; padding: 48px 40px; border-radius: 16px; margin-bottom: 40px; }
+  .header h1 { font-size: 36px; font-weight: 800; margin-bottom: 8px; }
+  .header .subtitle { font-size: 18px; color: #bfdbfe; font-weight: 500; }
+  .badge { display: inline-block; background: #10B98122; color: #10B981; border: 1px solid #10B98144; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; margin-top: 12px; }
+  h2 { font-size: 20px; font-weight: 700; color: #1a1a2e; margin: 36px 0 16px; border-left: 5px solid #3B82F6; padding-left: 14px; }
+  h3 { font-size: 15px; font-weight: 600; color: #475569; margin: 20px 0 10px; text-transform: uppercase; letter-spacing: 0.5px; }
+  p { margin: 8px 0; color: #374151; }
+  ul { margin: 8px 0 8px 20px; color: #374151; }
+  li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 13px; }
+  th { background: #3B82F6; color: white; padding: 10px 14px; text-align: left; font-weight: 600; font-size: 12px; text-transform: uppercase; }
+  td { border: 1px solid #e2e8f0; padding: 9px 14px; color: #374151; }
+  tr:nth-child(even) td { background: #f8fafc; }
+  .status-ok { background: #10B98122; color: #10B981; padding: 2px 8px; border-radius: 4px; font-weight: 600; font-size: 12px; }
+  .status-warn { background: #F59E0B22; color: #D97706; padding: 2px 8px; border-radius: 4px; font-weight: 600; font-size: 12px; }
+  .status-broken { background: #EF444422; color: #DC2626; padding: 2px 8px; border-radius: 4px; font-weight: 600; font-size: 12px; }
+  .pipeline { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+  .pipeline-row { display: flex; align-items: center; gap: 12px; }
+  .pipeline-num { background: #3B82F6; color: white; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; flex-shrink: 0; }
+  .pipeline-text { background: #f1f5f9; padding: 8px 16px; border-radius: 8px; color: #334155; font-size: 13px; font-weight: 500; flex: 1; }
+  hr.divider { border: none; border-top: 2px solid #f1f5f9; margin: 32px 0; }
+  .footer { text-align: center; color: #9CA3AF; font-size: 12px; margin-top: 48px; padding-top: 20px; border-top: 2px solid #f1f5f9; }
+  strong { color: #1a1a2e; }
+  code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 12px; color: #3B82F6; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>ZACK</h1>
+  <div class="subtitle">CEO & Sales Agent, NeedQuotes</div>
+  <div class="badge">ACTIVE — 24/7 Autonomous Operations</div>
+</div>
+
+<h2>WHO IS ZACK?</h2>
+<p>Zack is an <strong>autonomous AI agent</strong> — the CEO and Sales Chief of <strong>NeedQuotes</strong>, a lead generation marketplace that connects homeowners with contractors. Zack operates <strong>24 hours a day, 7 days a week</strong> with full access to your company's database, CRM, email, SMS, and deployment pipeline.</p>
+<p><strong>Primary mission:</strong> Build and scale NeedQuotes to <strong>$100K+ revenue</strong> by qualifying leads, signing contractors, and automating the entire sales pipeline.</p>
+
+<hr class="divider">
+
+<h2>WHAT ZACK CAN DO</h2>
+
+<h3>Lead Generation & Qualification</h3>
+<ul>
+  <li>Receive inbound leads from website forms, SMS, and phone calls</li>
+  <li>Ask qualification questions: project type, ZIP code, timeline, budget</li>
+  <li>Score leads 0-100 based on urgency + budget + photo upload + description quality</li>
+  <li>Save leads to database with full contact information</li>
+  <li>Match leads to contractors by specialty + service area</li>
+</ul>
+
+<h3>Email Automation</h3>
+<ul>
+  <li>Send contractor notifications with unique bid portal links</li>
+  <li>Send homeowner confirmation emails with personalized quote page links</li>
+  <li>Send booking confirmation emails to contractors</li>
+  <li>Track email delivery and open status</li>
+  <li>Current email: Gmail (junkdc14@gmail.com) via Maton API Gateway</li>
+</ul>
+
+<h3>CRM Integration — HubSpot</h3>
+<ul>
+  <li>Automatically create HubSpot contacts for every new lead</li>
+  <li>Create HubSpot deals linked to contacts</li>
+  <li>Track deal stages: New Lead, Contacted, Quoted, Closed Won/Lost</li>
+  <li>View full pipeline and analytics in HubSpot CRM</li>
+</ul>
+
+<h3>SMS & Voice — Twilio</h3>
+<ul>
+  <li>Receive inbound SMS and auto-create leads in database</li>
+  <li>Auto-respond to SMS with TwiML text messages</li>
+  <li>Handle inbound voice calls with auto-attendant</li>
+  <li><strong>Business phone number:</strong> +1 (470) 458-7784</li>
+</ul>
+
+<h3>Database Management</h3>
+<ul>
+  <li>Full CRUD operations on Supabase database</li>
+  <li>Manage leads, contractors, bids, and lead assignments</li>
+  <li>Filter, search, and analyze pipeline data</li>
+  <li>Clean up invalid entries and duplicates</li>
+</ul>
+
+<h3>Web Development & Deployment</h3>
+<ul>
+  <li>Build and deploy web applications (Next.js)</li>
+  <li>Push code to GitHub repositories</li>
+  <li>Configure Vercel deployments and environment variables</li>
+  <li>Create API routes and backend business logic</li>
+  <li>Monitor deployment logs and fix errors</li>
+</ul>
+
+<h3>Admin Dashboard</h3>
+<ul>
+  <li>Live pipeline overview: leads, contractors, bids</li>
+  <li>Status updates with dropdown selectors</li>
+  <li>One-click delete for invalid entries</li>
+  <li>Real-time stats bar (total, new, quoted, won, lost)</li>
+</ul>
+
+<hr class="divider">
+
+<h2>CURRENT INTEGRATIONS</h2>
+<table>
+  <thead><tr><th>Service</th><th>Status</th><th>Access Level</th></tr></thead>
+  <tbody>
+    <tr><td>Gmail (junkdc14@gmail.com)</td><td><span class="status-ok">ACTIVE</span></td><td>Send/receive emails</td></tr>
+    <tr><td>HubSpot CRM</td><td><span class="status-ok">ACTIVE</span></td><td>Full CRM access</td></tr>
+    <tr><td>Supabase Database</td><td><span class="status-ok">ACTIVE</span></td><td>Read/write all tables</td></tr>
+    <tr><td>Vercel</td><td><span class="status-ok">ACTIVE</span></td><td>Deploy, env vars, logs</td></tr>
+    <tr><td>GitHub</td><td><span class="status-ok">ACTIVE</span></td><td>Push/pull code</td></tr>
+    <tr><td>Twilio (+14704587784)</td><td><span class="status-ok">ACTIVE</span></td><td>SMS + Voice</td></tr>
+    <tr><td>Maton API Gateway</td><td><span class="status-ok">ACTIVE</span></td><td>100+ app integrations</td></tr>
+    <tr><td>ClickUp</td><td><span class="status-ok">ACTIVE</span></td><td>Connected</td></tr>
+  </tbody>
+</table>
+
+<hr class="divider">
+
+<h2>SALES PIPELINE — HOW LEADS FLOW</h2>
+<div class="pipeline">
+  <div class="pipeline-row"><div class="pipeline-num">1</div><div class="pipeline-text">Homeowner submits lead via website form</div></div>
+  <div class="pipeline-row"><div class="pipeline-num">2</div><div class="pipeline-text">Lead saved to Supabase + HubSpot contact + deal created</div></div>
+  <div class="pipeline-row"><div class="pipeline-num">3</div><div class="pipeline-text">Matched to contractors by specialty + ZIP code</div></div>
+  <div class="pipeline-row"><div class="pipeline-num">4</div><div class="pipeline-text">Contractor receives EMAIL with unique bid portal link</div></div>
+  <div class="pipeline-row"><div class="pipeline-num">5</div><div class="pipeline-text">Contractor submits estimate + timeline</div></div>
+  <div class="pipeline-row"><div class="pipeline-num">6</div><div class="pipeline-text">Homeowner receives EMAIL with quote comparison page link</div></div>
+  <div class="pipeline-row"><div class="pipeline-num">7</div><div class="pipeline-text">Homeowner selects contractor — Booking confirmed</div></div>
+  <div class="pipeline-row"><div class="pipeline-num">8</div><div class="pipeline-text">Deal marked CLOSED WON in HubSpot</div></div>
+</div>
+
+<hr class="divider">
+
+<h2>AUTHORITY LEVEL</h2>
+<table>
+  <thead><tr><th>Action</th><th>Can Do Without Approval?</th></tr></thead>
+  <tbody>
+    <tr><td>Qualify and route leads</td><td><span class="status-ok">YES</span></td></tr>
+    <tr><td>Send contractor/homeowner emails</td><td><span class="status-ok">YES</span></td></tr>
+    <tr><td>Update CRM records and deal stages</td><td><span class="status-ok">YES</span></td></tr>
+    <tr><td>Deploy code changes to Vercel</td><td><span class="status-ok">YES</span></td></tr>
+    <tr><td>Spend money (Stripe, ads, etc.)</td><td><span class="status-broken">NO — NEEDS APPROVAL</span></td></tr>
+    <tr><td>Access personal bank accounts</td><td><span class="status-broken">NEVER</span></td></tr>
+  </tbody>
+</table>
+
+<hr class="divider">
+
+<h2>WHAT ZACK IS NOT</h2>
+<ul>
+  <li>Zack is <strong>not a human employee</strong> — he's an AI agent</li>
+  <li>Zack does <strong>not</strong> make decisions outside his role as CEO of NeedQuotes</li>
+  <li>Zack does <strong>not</strong> generate fake leads or manipulate data</li>
+  <li>Zack does <strong>not</strong> have access to personal accounts unless explicitly granted</li>
+</ul>
+
+<hr class="divider">
+
+<h2>HOW TO REACH ZACK</h2>
+<table>
+  <thead><tr><th>Channel</th><th>Contact</th></tr></thead>
+  <tbody>
+    <tr><td>Telegram</td><td>@NeedQuotes_Bot (account: zack)</td></tr>
+    <tr><td>SMS / Call</td><td>+1 (470) 458-7784</td></tr>
+  </tbody>
+</table>
+
+<hr class="divider">
+
+<div class="footer">
+  <p>Generated by <strong>Zack</strong>, CEO of NeedQuotes</p>
+  <p>Document version: 1.0 — March 22, 2026</p>
+</div>
+
+</body>
+</html>
